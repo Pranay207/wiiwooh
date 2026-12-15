@@ -1,0 +1,162 @@
+{
+  "audio": [
+    {
+      "duration": 0.1335,
+      "ended": true,
+      "error": null,
+      "muted": true,
+      "name": "slice",
+      "readyState": 4
+    },
+    {
+      "duration": 0.7135,
+      "ended": true,
+      "error": null,
+      "muted": true,
+      "name": "bomb",
+      "readyState": 4
+    },
+    {
+      "duration": 0.2335,
+      "ended": true,
+      "error": null,
+      "muted": true,
+      "name": "miss",
+      "readyState": 4
+    },
+    {
+      "duration": 0.0535,
+      "ended": true,
+      "error": null,
+      "muted": true,
+      "name": "tick",
+      "readyState": 4
+    },
+    {
+      "duration": 0.7135,
+      "ended": true,
+      "error": null,
+      "muted": true,
+      "name": "round-end",
+      "readyState": 4
+    }
+  ],
+  "imageStatus": "Images loaded: 19/19",
+  "images": [
+    {
+      "complete": true,
+      "naturalHeight": 160,
+      "naturalWidth": 160,
+      "source": "/assets/fruit-slash/sprites/fruit-1.png"
+    },
+    {
+      "complete": true,
+      "naturalHeight": 160,
+      "naturalWidth": 160,
+      "source": "/assets/fruit-slash/sprites/fruit-1-left.png"
+    },
+    {
+      "complete": true,
+      "naturalHeight": 160,
+      "naturalWidth": 160,
+      "source": "/assets/fruit-slash/sprites/fruit-1-right.png"
+    },
+    {
+      "complete": true,
+      "naturalHeight": 160,
+      "naturalWidth": 160,
+      "source": "/assets/fruit-slash/sprites/fruit-2.png"
+    },
+    {
+      "complete": true,
+      "naturalHeight": 160,
+      "naturalWidth": 160,
+      "source": "/assets/fruit-slash/sprites/fruit-2-left.png"
+    },
+    {
+      "complete": true,
+      "naturalHeight": 160,
+      "naturalWidth": 160,
+      "source": "/assets/fruit-slash/sprites/fruit-2-right.png"
+    },
+    {
+      "complete": true,
+      "naturalHeight": 160,
+      "naturalWidth": 160,
+      "source": "/assets/fruit-slash/sprites/fruit-3.png"
+    },
+    {
+      "complete": true,
+      "naturalHeight": 160,
+      "naturalWidth": 160,
+      "source": "/assets/fruit-slash/sprites/fruit-3-left.png"
+    },
+    {
+      "complete": true,
+      "naturalHeight": 160,
+      "naturalWidth": 160,
+      "source": "/assets/fruit-slash/sprites/fruit-3-right.png"
+    },
+    {
+      "complete": true,
+      "naturalHeight": 160,
+      "naturalWidth": 160,
+      "source": "/assets/fruit-slash/sprites/fruit-4.png"
+    },
+    {
+      "complete": true,
+      "naturalHeight": 160,
+      "naturalWidth": 160,
+      "source": "/assets/fruit-slash/sprites/fruit-4-left.png"
+    },
+    {
+      "complete": true,
+      "naturalHeight": 160,
+      "naturalWidth": 160,
+      "source": "/assets/fruit-slash/sprites/fruit-4-right.png"
+    },
+    {
+      "complete": true,
+      "naturalHeight": 160,
+      "naturalWidth": 160,
+      "source": "/assets/fruit-slash/sprites/fruit-5.png"
+    },
+    {
+      "complete": true,
+      "naturalHeight": 160,
+      "naturalWidth": 160,
+      "source": "/assets/fruit-slash/sprites/fruit-5-left.png"
+    },
+    {
+      "complete": true,
+      "naturalHeight": 160,
+      "naturalWidth": 160,
+      "source": "/assets/fruit-slash/sprites/fruit-5-right.png"
+    },
+    {
+      "complete": true,
+      "naturalHeight": 160,
+      "naturalWidth": 160,
+      "source": "/assets/fruit-slash/sprites/bomb.png"
+    },
+    {
+      "complete": true,
+      "naturalHeight": 160,
+      "naturalWidth": 160,
+      "source": "/assets/fruit-slash/sprites/explosion.png"
+    },
+    {
+      "complete": true,
+      "naturalHeight": 160,
+      "naturalWidth": 160,
+      "source": "/assets/fruit-slash/sprites/slash-trail.png"
+    },
+    {
+      "complete": true,
+      "naturalHeight": 1080,
+      "naturalWidth": 1920,
+      "source": "/assets/fruit-slash/background.png"
+    }
+  ],
+  "playbackStatus": "Browser playback passed: 5/5 ended without media errors."
+}

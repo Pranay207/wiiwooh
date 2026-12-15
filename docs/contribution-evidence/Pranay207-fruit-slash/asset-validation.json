@@ -1,0 +1,287 @@
+{
+  "issue": 54,
+  "file_count": 25,
+  "pack_bytes": 60822,
+  "sprites": [
+    {
+      "path": "sprites/bomb.png",
+      "size": [
+        160,
+        160
+      ],
+      "transparent": true,
+      "clear_gutter_px": 16,
+      "bytes": 799
+    },
+    {
+      "path": "sprites/explosion.png",
+      "size": [
+        160,
+        160
+      ],
+      "transparent": true,
+      "clear_gutter_px": 16,
+      "bytes": 1237
+    },
+    {
+      "path": "sprites/fruit-1-left.png",
+      "size": [
+        160,
+        160
+      ],
+      "transparent": true,
+      "clear_gutter_px": 16,
+      "bytes": 708
+    },
+    {
+      "path": "sprites/fruit-1-right.png",
+      "size": [
+        160,
+        160
+      ],
+      "transparent": true,
+      "clear_gutter_px": 16,
+      "bytes": 791
+    },
+    {
+      "path": "sprites/fruit-1.png",
+      "size": [
+        160,
+        160
+      ],
+      "transparent": true,
+      "clear_gutter_px": 16,
+      "bytes": 1102
+    },
+    {
+      "path": "sprites/fruit-2-left.png",
+      "size": [
+        160,
+        160
+      ],
+      "transparent": true,
+      "clear_gutter_px": 16,
+      "bytes": 677
+    },
+    {
+      "path": "sprites/fruit-2-right.png",
+      "size": [
+        160,
+        160
+      ],
+      "transparent": true,
+      "clear_gutter_px": 16,
+      "bytes": 792
+    },
+    {
+      "path": "sprites/fruit-2.png",
+      "size": [
+        160,
+        160
+      ],
+      "transparent": true,
+      "clear_gutter_px": 16,
+      "bytes": 1017
+    },
+    {
+      "path": "sprites/fruit-3-left.png",
+      "size": [
+        160,
+        160
+      ],
+      "transparent": true,
+      "clear_gutter_px": 16,
+      "bytes": 675
+    },
+    {
+      "path": "sprites/fruit-3-right.png",
+      "size": [
+        160,
+        160
+      ],
+      "transparent": true,
+      "clear_gutter_px": 16,
+      "bytes": 691
+    },
+    {
+      "path": "sprites/fruit-3.png",
+      "size": [
+        160,
+        160
+      ],
+      "transparent": true,
+      "clear_gutter_px": 16,
+      "bytes": 778
+    },
+    {
+      "path": "sprites/fruit-4-left.png",
+      "size": [
+        160,
+        160
+      ],
+      "transparent": true,
+      "clear_gutter_px": 16,
+      "bytes": 634
+    },
+    {
+      "path": "sprites/fruit-4-right.png",
+      "size": [
+        160,
+        160
+      ],
+      "transparent": true,
+      "clear_gutter_px": 16,
+      "bytes": 698
+    },
+    {
+      "path": "sprites/fruit-4.png",
+      "size": [
+        160,
+        160
+      ],
+      "transparent": true,
+      "clear_gutter_px": 16,
+      "bytes": 730
+    },
+    {
+      "path": "sprites/fruit-5-left.png",
+      "size": [
+        160,
+        160
+      ],
+      "transparent": true,
+      "clear_gutter_px": 16,
+      "bytes": 665
+    },
+    {
+      "path": "sprites/fruit-5-right.png",
+      "size": [
+        160,
+        160
+      ],
+      "transparent": true,
+      "clear_gutter_px": 16,
+      "bytes": 670
+    },
+    {
+      "path": "sprites/fruit-5.png",
+      "size": [
+        160,
+        160
+      ],
+      "transparent": true,
+      "clear_gutter_px": 16,
+      "bytes": 950
+    },
+    {
+      "path": "sprites/slash-trail.png",
+      "size": [
+        160,
+        160
+      ],
+      "transparent": true,
+      "clear_gutter_px": 16,
+      "bytes": 633
+    }
+  ],
+  "fruit_pairs": [
+    {
+      "fruit_id": 1,
+      "non_overlapping": true,
+      "aligned_cut_face_matches_source": true
+    },
+    {
+      "fruit_id": 2,
+      "non_overlapping": true,
+      "aligned_cut_face_matches_source": true
+    },
+    {
+      "fruit_id": 3,
+      "non_overlapping": true,
+      "aligned_cut_face_matches_source": true
+    },
+    {
+      "fruit_id": 4,
+      "non_overlapping": true,
+      "aligned_cut_face_matches_source": true
+    },
+    {
+      "fruit_id": 5,
+      "non_overlapping": true,
+      "aligned_cut_face_matches_source": true
+    }
+  ],
+  "audio": [
+    {
+      "path": "audio/slice.ogg",
+      "bytes": 1827,
+      "decoded_duration_seconds": 0.15,
+      "sample_rate": 48000,
+      "channels": 1,
+      "decoded_peak_dbfs": -7.145,
+      "clipped_samples": 0,
+      "leading_silence_ms_at_minus60db": 3.0,
+      "trailing_silence_ms_at_minus60db": 0.583,
+      "decoded_sha256": "d56d4ad0456ff0cb9146a32fa04124e94304f7384e3078bdec87d7e8b17dcecf"
+    },
+    {
+      "path": "audio/bomb.ogg",
+      "bytes": 5146,
+      "decoded_duration_seconds": 0.72,
+      "sample_rate": 48000,
+      "channels": 1,
+      "decoded_peak_dbfs": -5.622,
+      "clipped_samples": 0,
+      "leading_silence_ms_at_minus60db": 0.0,
+      "trailing_silence_ms_at_minus60db": 1.708,
+      "decoded_sha256": "1ffb5a333dc62e01b9b029adbdcee9e3bb040b646970f55949892bffffa57023"
+    },
+    {
+      "path": "audio/miss.ogg",
+      "bytes": 2290,
+      "decoded_duration_seconds": 0.24,
+      "sample_rate": 48000,
+      "channels": 1,
+      "decoded_peak_dbfs": -6.201,
+      "clipped_samples": 0,
+      "leading_silence_ms_at_minus60db": 0.0,
+      "trailing_silence_ms_at_minus60db": 0.938,
+      "decoded_sha256": "2e124e9fd60deab55789f959142899896b994bb77c823df12a0737e3ce485c96"
+    },
+    {
+      "path": "audio/tick.ogg",
+      "bytes": 1396,
+      "decoded_duration_seconds": 0.065,
+      "sample_rate": 48000,
+      "channels": 1,
+      "decoded_peak_dbfs": -6.01,
+      "clipped_samples": 0,
+      "leading_silence_ms_at_minus60db": 0.021,
+      "trailing_silence_ms_at_minus60db": 0.062,
+      "decoded_sha256": "42108b23e32dfb7af1126d3f26a92ba5cb5dc0d2b8b93990e3e41edab363cb78"
+    },
+    {
+      "path": "audio/round-end.ogg",
+      "bytes": 7830,
+      "decoded_duration_seconds": 0.72,
+      "sample_rate": 48000,
+      "channels": 1,
+      "decoded_peak_dbfs": -5.972,
+      "clipped_samples": 0,
+      "leading_silence_ms_at_minus60db": 0.0,
+      "trailing_silence_ms_at_minus60db": 0.667,
+      "decoded_sha256": "0761403f279c2074a0e094dea5aae5ae367fb69bdbfba53cd6772af6a1fd5eb7"
+    }
+  ],
+  "all_files_credited": true,
+  "background": {
+    "path": "background.png",
+    "size": [
+      1920,
+      1080
+    ],
+    "opaque": true,
+    "bytes": 19688
+  },
+  "all_required_checks_passed": true
+}

@@ -1,0 +1,42 @@
+[
+  {
+    "category": "fruits",
+    "source_page": "https://opengameart.org/content/2d-fruits",
+    "url": "https://opengameart.org/sites/default/files/Fruits_1.png",
+    "bytes": 4802,
+    "sha256": "713e49b4c15cf816d5d2fdc7bb07683b8b4c0689b5196a2908bec271be456010",
+    "license": "CC0-1.0"
+  },
+  {
+    "category": "fruits",
+    "source_page": "https://opengameart.org/content/2d-fruits",
+    "url": "https://opengameart.org/sites/default/files/Slices.png",
+    "bytes": 6004,
+    "sha256": "f87314a71247aaa625bc3a0011ad6362189b24075132d04494c5f7575bed62ae",
+    "license": "CC0-1.0"
+  },
+  {
+    "category": "bomb",
+    "source_page": "https://opengameart.org/content/cc0-explosive-icons",
+    "url": "https://opengameart.org/sites/default/files/explosive-thekingphoenix.zip",
+    "bytes": 2839,
+    "sha256": "a98d284750e2833c974689a1d3b51701eb14e69c776a9aec76317049b8bbf41f",
+    "license": "CC0-1.0"
+  },
+  {
+    "category": "particles",
+    "source_page": "https://opengameart.org/content/lpc-explosions",
+    "url": "https://opengameart.org/sites/default/files/Pix.zip",
+    "bytes": 39003,
+    "sha256": "13b8efaf2eb60ef875a585102b89b28ed382cd80f8fd39c97f696d8524d190a7",
+    "license": "CC0-1.0"
+  },
+  {
+    "category": "wood",
+    "source_page": "https://opengameart.org/content/seamless-wood-textures",
+    "url": "https://opengameart.org/sites/default/files/spr_wood_texture_0.png",
+    "bytes": 158,
+    "sha256": "61ce67b0d61e9686b486053cd05aba5d10be63e0aab1c345e6f9a328cb8ebb35",
+    "license": "CC0-1.0"
+  }
+]

@@ -1,0 +1,255 @@
+{
+  "issue": 54,
+  "fruit_names": [
+    "apple",
+    "pear",
+    "lemon",
+    "orange",
+    "peach"
+  ],
+  "files": [
+    {
+      "path": "sprites/fruit-1.png",
+      "kind": "sprite",
+      "author": "ScratchIO",
+      "source_url": "https://opengameart.org/content/2d-fruits",
+      "source_detail": "Fruits_1.png, cell (0, 0, 32, 32): apple; 4px padding and 4x nearest-neighbour export",
+      "license": "CC0-1.0",
+      "bytes": 1102,
+      "sha256": "af4bffc875866a818770ab55280c6402905f98784866723f86fce0e06eaf4077"
+    },
+    {
+      "path": "sprites/fruit-1-left.png",
+      "kind": "sprite",
+      "author": "ScratchIO",
+      "source_url": "https://opengameart.org/content/2d-fruits",
+      "source_detail": "Slices.png, cut face (0, 0, 32, 32): apple, left 16px half; original centre retained on padded canvas; 4x nearest-neighbour export",
+      "license": "CC0-1.0",
+      "bytes": 708,
+      "sha256": "55f972e623af1f44ea597492061330c87d501566f1f6ed6c5a1a315f83ec3a34"
+    },
+    {
+      "path": "sprites/fruit-1-right.png",
+      "kind": "sprite",
+      "author": "ScratchIO",
+      "source_url": "https://opengameart.org/content/2d-fruits",
+      "source_detail": "Slices.png, cut face (0, 0, 32, 32): apple, right 16px half; original centre retained on padded canvas; 4x nearest-neighbour export",
+      "license": "CC0-1.0",
+      "bytes": 791,
+      "sha256": "8afbe98cd0184d9d2632f1e6afb7500c5dbc64a7c0ef29d13bf3314ae7e9083c"
+    },
+    {
+      "path": "sprites/fruit-2.png",
+      "kind": "sprite",
+      "author": "ScratchIO",
+      "source_url": "https://opengameart.org/content/2d-fruits",
+      "source_detail": "Fruits_1.png, cell (32, 0, 32, 32): pear; 4px padding and 4x nearest-neighbour export",
+      "license": "CC0-1.0",
+      "bytes": 1017,
+      "sha256": "2448a20a0f5be41a3be9a78b45888f06b841631b76fbe83c825dbf992e28810b"
+    },
+    {
+      "path": "sprites/fruit-2-left.png",
+      "kind": "sprite",
+      "author": "ScratchIO",
+      "source_url": "https://opengameart.org/content/2d-fruits",
+      "source_detail": "Slices.png, cut face (0, 32, 32, 32): pear, left 16px half; original centre retained on padded canvas; 4x nearest-neighbour export",
+      "license": "CC0-1.0",
+      "bytes": 677,
+      "sha256": "546797e240744b5590f527dc5f3f47b9c3546e3a8d41e6ee8ae59637cab37b1c"
+    },
+    {
+      "path": "sprites/fruit-2-right.png",
+      "kind": "sprite",
+      "author": "ScratchIO",
+      "source_url": "https://opengameart.org/content/2d-fruits",
+      "source_detail": "Slices.png, cut face (0, 32, 32, 32): pear, right 16px half; original centre retained on padded canvas; 4x nearest-neighbour export",
+      "license": "CC0-1.0",
+      "bytes": 792,
+      "sha256": "a6845a4a305ed1f55cf3ca19f209ff0cc4a6d244fe4fd23f9055316785a73c3c"
+    },
+    {
+      "path": "sprites/fruit-3.png",
+      "kind": "sprite",
+      "author": "ScratchIO",
+      "source_url": "https://opengameart.org/content/2d-fruits",
+      "source_detail": "Fruits_1.png, cell (64, 0, 32, 32): lemon; 4px padding and 4x nearest-neighbour export",
+      "license": "CC0-1.0",
+      "bytes": 778,
+      "sha256": "2c38a48e5874bf0c9136df934720c4cd5f381c55a0d6391a90ce7a4a2b61c413"
+    },
+    {
+      "path": "sprites/fruit-3-left.png",
+      "kind": "sprite",
+      "author": "ScratchIO",
+      "source_url": "https://opengameart.org/content/2d-fruits",
+      "source_detail": "Slices.png, cut face (0, 64, 32, 32): lemon, left 16px half; original centre retained on padded canvas; 4x nearest-neighbour export",
+      "license": "CC0-1.0",
+      "bytes": 675,
+      "sha256": "e201cb88cf9775a2b7ac587f9d6dede1ad87afc6cf835c9704c94e5c5798dac7"
+    },
+    {
+      "path": "sprites/fruit-3-right.png",
+      "kind": "sprite",
+      "author": "ScratchIO",
+      "source_url": "https://opengameart.org/content/2d-fruits",
+      "source_detail": "Slices.png, cut face (0, 64, 32, 32): lemon, right 16px half; original centre retained on padded canvas; 4x nearest-neighbour export",
+      "license": "CC0-1.0",
+      "bytes": 691,
+      "sha256": "64393706796ab776c1da429dfc5080256d2038885003a6d0ef65941116c4cc4b"
+    },
+    {
+      "path": "sprites/fruit-4.png",
+      "kind": "sprite",
+      "author": "ScratchIO",
+      "source_url": "https://opengameart.org/content/2d-fruits",
+      "source_detail": "Fruits_1.png, cell (96, 0, 32, 32): orange; 4px padding and 4x nearest-neighbour export",
+      "license": "CC0-1.0",
+      "bytes": 730,
+      "sha256": "3bf04f702a2739be561c2ea40acca0a137445105b0d515020385ff31264e3744"
+    },
+    {
+      "path": "sprites/fruit-4-left.png",
+      "kind": "sprite",
+      "author": "ScratchIO",
+      "source_url": "https://opengameart.org/content/2d-fruits",
+      "source_detail": "Slices.png, cut face (64, 64, 32, 32): orange, left 16px half; original centre retained on padded canvas; 4x nearest-neighbour export",
+      "license": "CC0-1.0",
+      "bytes": 634,
+      "sha256": "6f9f64f63f864c6f53ed9761e4bf998eb231e53b243cf3f24618da444e3125e3"
+    },
+    {
+      "path": "sprites/fruit-4-right.png",
+      "kind": "sprite",
+      "author": "ScratchIO",
+      "source_url": "https://opengameart.org/content/2d-fruits",
+      "source_detail": "Slices.png, cut face (64, 64, 32, 32): orange, right 16px half; original centre retained on padded canvas; 4x nearest-neighbour export",
+      "license": "CC0-1.0",
+      "bytes": 698,
+      "sha256": "f0717690604cd9388e4b81143e66263b304116887146d03590f77aa57adea108"
+    },
+    {
+      "path": "sprites/fruit-5.png",
+      "kind": "sprite",
+      "author": "ScratchIO",
+      "source_url": "https://opengameart.org/content/2d-fruits",
+      "source_detail": "Fruits_1.png, cell (64, 64, 32, 32): peach; 4px padding and 4x nearest-neighbour export",
+      "license": "CC0-1.0",
+      "bytes": 950,
+      "sha256": "16ad18a26bff49f826015f01a70a797cc596ab7ce3b2f082eaf5befcdb327fe9"
+    },
+    {
+      "path": "sprites/fruit-5-left.png",
+      "kind": "sprite",
+      "author": "ScratchIO",
+      "source_url": "https://opengameart.org/content/2d-fruits",
+      "source_detail": "Slices.png, cut face (32, 192, 32, 32): peach, left 16px half; original centre retained on padded canvas; 4x nearest-neighbour export",
+      "license": "CC0-1.0",
+      "bytes": 665,
+      "sha256": "8cba20ccf027b4816397648c2d0166aa23cc3b7982168a0b94d23b090974f3b9"
+    },
+    {
+      "path": "sprites/fruit-5-right.png",
+      "kind": "sprite",
+      "author": "ScratchIO",
+      "source_url": "https://opengameart.org/content/2d-fruits",
+      "source_detail": "Slices.png, cut face (32, 192, 32, 32): peach, right 16px half; original centre retained on padded canvas; 4x nearest-neighbour export",
+      "license": "CC0-1.0",
+      "bytes": 670,
+      "sha256": "1dbf3f920edbb2e29d39d6099b7fec5c21cb455fd0b1d785e9416266c29553b5"
+    },
+    {
+      "path": "sprites/bomb.png",
+      "kind": "sprite",
+      "author": "thekingphoenix; collected by AntumDeluge",
+      "source_url": "https://opengameart.org/content/cc0-explosive-icons",
+      "source_detail": "explosive-thekingphoenix.zip / 32x32/bomb_01.png; 4px padding and 4x nearest-neighbour export",
+      "license": "CC0-1.0",
+      "bytes": 799,
+      "sha256": "f7b6cc4c2536666024ab649389e0be9b6b4d78d9e3dfee7de408659ed534067a"
+    },
+    {
+      "path": "sprites/explosion.png",
+      "kind": "sprite",
+      "author": "theidiotmachine",
+      "source_url": "https://opengameart.org/content/lpc-explosions",
+      "source_detail": "Pix.zip / nicebang2d-1.png, frame 3 at (96, 0, 32, 32); 4px padding and 4x nearest-neighbour export",
+      "license": "CC0-1.0",
+      "bytes": 1237,
+      "sha256": "2405a3566938146f7fee4cedab68668e7b4fbc8a56cf4b4dccdf8c2335a99277"
+    },
+    {
+      "path": "sprites/slash-trail.png",
+      "kind": "sprite",
+      "author": "theidiotmachine",
+      "source_url": "https://opengameart.org/content/lpc-explosions",
+      "source_detail": "Pix.zip / sparkles.png, frame 3 at (96, 0, 32, 32); used as the permitted hit-spark alternative; 4px padding and 4x nearest-neighbour export",
+      "license": "CC0-1.0",
+      "bytes": 633,
+      "sha256": "0b32fddbb42c6daa0aa32ab77b236b042991b29bab9aebf0d90a6c2cef8ca677"
+    },
+    {
+      "path": "background.png",
+      "kind": "background",
+      "author": "MystiqMiu",
+      "source_url": "https://opengameart.org/content/seamless-wood-textures",
+      "source_detail": "spr_wood_texture_0.png; 4x nearest-neighbour export, repeated as 30x17 tiles and clipped to 1920x1080",
+      "license": "CC0-1.0",
+      "bytes": 19688,
+      "sha256": "8ca5015d004f292bc9d7a7a5f0aa5d84c6270e925093fda220fe4293bb700ae7"
+    },
+    {
+      "path": "audio/slice.ogg",
+      "kind": "audio",
+      "author": "Pranay207",
+      "source_url": "Original procedural synthesis for wiiwooh issue #54; no recorded samples",
+      "source_detail": "0.15s high-passed seeded-noise swish with a sine-squared envelope; zero-DC centring, 2ms/8ms edge fades, -6dBFS sample peak, mono 48kHz Ogg Opus at a 64kbps VBR target",
+      "license": "CC0-1.0",
+      "bytes": 1827,
+      "sha256": "913c7f213bb3475611f31d7e21658fea755c30fbf3ae6743ee25d560b6f66c1b"
+    },
+    {
+      "path": "audio/bomb.ogg",
+      "kind": "audio",
+      "author": "Pranay207",
+      "source_url": "Original procedural synthesis for wiiwooh issue #54; no recorded samples",
+      "source_detail": "0.72s low-passed seeded noise plus a 105-to-32Hz downward chirp, exponential decay; zero-DC centring, 2ms/8ms edge fades, -6dBFS sample peak, mono 48kHz Ogg Opus at a 64kbps VBR target",
+      "license": "CC0-1.0",
+      "bytes": 5146,
+      "sha256": "9afb55327427fb2ceab3ae8e9b20b67088b7b82298c99ff7484782d18694f02f"
+    },
+    {
+      "path": "audio/miss.ogg",
+      "kind": "audio",
+      "author": "Pranay207",
+      "source_url": "Original procedural synthesis for wiiwooh issue #54; no recorded samples",
+      "source_detail": "0.24s 420-to-105Hz falling chirp with a soft filtered-noise impact; zero-DC centring, 2ms/8ms edge fades, -6dBFS sample peak, mono 48kHz Ogg Opus at a 64kbps VBR target",
+      "license": "CC0-1.0",
+      "bytes": 2290,
+      "sha256": "da24ba0102aadadafb144bd872a5e86be68f0917fcb2e9d38c74205ee0d3452a"
+    },
+    {
+      "path": "audio/tick.ogg",
+      "kind": "audio",
+      "author": "Pranay207",
+      "source_url": "Original procedural synthesis for wiiwooh issue #54; no recorded samples",
+      "source_detail": "0.065s 1100Hz tick plus a 3300Hz harmonic and short exponential decay; zero-DC centring, 2ms/8ms edge fades, -6dBFS sample peak, mono 48kHz Ogg Opus at a 64kbps VBR target",
+      "license": "CC0-1.0",
+      "bytes": 1396,
+      "sha256": "2e2e7d048c521133acec77c06698c5e167ed0f3875cc0b38e3eec209abb2eb55"
+    },
+    {
+      "path": "audio/round-end.ogg",
+      "kind": "audio",
+      "author": "Pranay207",
+      "source_url": "Original procedural synthesis for wiiwooh issue #54; no recorded samples",
+      "source_detail": "0.72s original C5-E5-G5-C6 arpeggio, sine tones with a quiet octave harmonic and short decays; zero-DC centring, 2ms/8ms edge fades, -6dBFS sample peak, mono 48kHz Ogg Opus at a 64kbps VBR target",
+      "license": "CC0-1.0",
+      "bytes": 7830,
+      "sha256": "31d0ceb8aca148fc657fc3fcc04bfa7e6d37268fa6eea07ce7218999648efa1e"
+    }
+  ],
+  "file_count_including_license": 25,
+  "pack_bytes": 60822,
+  "budget_bytes": 3145728
+}
