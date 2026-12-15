@@ -187,7 +187,7 @@ in the source table. Credit is retained here for provenance.
 
 The pack contains reusable assets; game code integration is a separate task.
 '''
-    (out / 'LICENSE-ASSETS.md').write_text(license_text, encoding='utf-8')
+    (out / 'LICENSE-ASSETS.md').write_bytes(license_text.encode('utf-8'))
     for record in records:
         data = (out / record['path']).read_bytes()
         record.update(bytes=len(data), sha256=hashlib.sha256(data).hexdigest())
