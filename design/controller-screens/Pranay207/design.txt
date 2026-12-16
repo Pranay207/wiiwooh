@@ -1,0 +1,106 @@
+SIGNAL ARCADE / PHONE CONTROLLER
+OpenCode'26 / wiiwooh issue #24 / Pranay207
+
+VIEW-ONLY FIGMA
+Controller screens:
+https://www.figma.com/design/3gnTjA5KO7DHvNpfzq6Gla?node-id=24-359
+Components page (Controller — #24 library section):
+https://www.figma.com/design/3gnTjA5KO7DHvNpfzq6Gla?node-id=24-238
+Anyone with the link can view. The same file also contains the companion
+host-screen proposal; the Controller screens page is the deliverable here.
+
+FRAME INVENTORY
+Seventeen 844 x 390 landscape PNGs at 1x:
+C1-join.png
+C2-enable-motion.png
+C2-enable-motion-granted.png
+C2-enable-motion-denied.png
+C2-enable-motion-unsupported.png
+C2-enable-motion-unavailable.png
+C3-calibrate.png
+C3-calibrate-success.png
+C4-lobby-wait.png
+C5-play.png
+C5-play-pressed.png
+C5-play-recentering.png
+C6-rotate-overlay.png
+C7-settings.png
+C8-status-disconnected.png
+C8-status-host-reconnecting.png
+C8-status-kicked.png
+
+One additional 390 x 844 portrait PNG:
+C6-rotate-overlay-portrait.png
+
+PALETTE / HEX
+Canvas         #07111F
+Panel          #111F33
+Raised control #1A2C45
+Primary text   #F5F7FB
+Secondary text #B8C5D9
+Accent         #A7AEFF
+Border         #405069
+Player 1 Cyan  #60D5FF
+Player 2 Lime  #B3F36D
+Player 3 Orange #FFAA62
+Player 4 Pink  #E896FF
+Error          #FF897A
+Success        #7CE3AF
+Player identity always combines a number, colour name and colour.
+
+FONTS / SIL OFL 1.1
+Space Grotesk: Regular, Medium, Bold. Headings 32/36, card titles 22/28,
+body 16/22, labels 16/20, supporting text 14/20, Fire 48/56.
+IBM Plex Mono: Medium and Bold. Captions 12/16 and room code 20/26.
+The included OFL notices cover both families. No font binaries are included.
+
+SPACING
+Shared scale: 8, 16, 24, 32, 48, 64, 96 px.
+Landscape safe margins: 48 px left/right; 16 px top; at least 16 px bottom.
+Header: 748 x 32 at (48,16). Standard content begins at y=72.
+Two-column screens: 300 px guidance + 24 px gap + 424 px control stack.
+Form fields: 136 px room code + 16 px gap + 272 px player name.
+Colour choices: four 100 x 56 targets separated by 8 px.
+
+NATIVE COMPONENTS
+The Components page has 35 controller main components organised into
+Action, Field, Colour choice, Card, Fire, Toggle, Slider, Recenter and
+Calibration families. Screen controls use linked instances with editable
+text and shared colour/spacing bindings.
+Action: Primary, Secondary, Disabled; text property for the label.
+Colour choice: four numbered colours, selected/unselected variants.
+Card: Neutral, Success, Error; status, title and detail text properties.
+Fire: Ready, Pressed, Paused for all four player colours.
+Toggle: On/Off. Slider: sensitivity/dead-zone defaults.
+Recenter: Ready/Holding. Calibration: Waiting/Success.
+
+TOUCH AND GAMEPLAY HANDOFF
+Every interactive target is at least 48 x 48 px, including each slider's
+full 48 px high hit region. Slider thumbs are 24 px visuals within that
+larger target; the visual thumb is not the entire hit area.
+The Fire target is 352 x 272 at (444,94). Recenter is 176 x 88 at (48,262),
+leaving a 220 px inert horizontal separation between the two targets.
+Recenter requires a deliberate one-second hold; its progress state pauses
+Fire input. This hold behaviour is a design proposal for implementation.
+Settings are opened from the lobby, not through a small control beside Fire.
+The C7 background is a dimmed, inert play preview. Gameplay inputs are inactive
+while the settings sheet is open.
+The active-play screen keeps the room/player status non-interactive.
+
+Motion states have distinct next steps: request permission, continue after
+grant, explain browser settings after denial, suggest another capable phone
+when unsupported, and retry when no sensor readings arrive.
+The orientation notice clears automatically in landscape; both landscape
+and portrait representations are included.
+Settings defaults proposed here: sensitivity 1.0x (range 0.5x-2.0x), dead
+zone 8% (range 0%-30%), both inversion toggles off. Reset restores these.
+
+Connection recovery follows ARCHITECTURE.md: disconnected players reclaim
+their slot in the lobby; the host has a 15-second reconnect grace period,
+and a running game returns to the lobby. Kicked players are offered a new
+room rather than a reconnect promise.
+
+SCOPE
+This is a design proposal, not an implemented motion engine, sensor test,
+network test or functional settings screen. KITE and Pranay207 are sample
+room/player values. No external imagery or proprietary game assets are used.
