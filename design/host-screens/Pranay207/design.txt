@@ -1,0 +1,93 @@
+wiiwooh host screens — Signal Arcade
+Contributor: Pranay207
+Issue: https://github.com/opencodeiiita/wiiwooh/issues/23
+
+FIGMA / VIEW ONLY
+Host screens:
+https://www.figma.com/design/3gnTjA5KO7DHvNpfzq6Gla?node-id=0-1
+Components page:
+https://www.figma.com/design/3gnTjA5KO7DHvNpfzq6Gla?node-id=2-2
+The file was checked in a signed-out browser: the host frames render without
+sign-in, while editing and inspection prompt for a Figma account.
+Sharing setting verified: Anyone can view.
+
+DIRECTION
+A dark, spacious arcade host display. The pale periwinkle accent identifies
+host actions; player colours stay consistent across the lobby, countdown,
+game HUDs and results. Every player is also identified by a number and name.
+All UI text, frames, auto layout, variants and component instances remain
+editable in Figma. Gameplay sprites are the discrete, credited CC0 images
+already accepted in the repository.
+
+FRAME SIZE AND STATES
+All screen frames: 1920 x 1080, landscape. Export PNG at 1x.
+H1-create-room: QR-led invitation, room code KITE, joining hint.
+H2-lobby: four motion-ready players; enabled Start.
+H2-lobby-start-disabled: Milo still needs setup; Start is disabled with reason.
+H3-countdown-3, H3-countdown-2, H3-countdown-1: separate countdown beats.
+H4-fruit-slash: shared timer, four player scores and swing hint.
+H5-target-rush: timer, scores, four numbered and differently shaped crosshairs.
+H6-results: ordered scores, round winner and disconnected player's final score.
+H7-host-reconnecting: recoverable connection interruption.
+H7-host-error: retry after the host cannot reach the server.
+H7-host-room-ended: closed-room recovery using a new room.
+H0-components is a native showcase frame on the Components page.
+
+PALETTE / HEX
+Background       #07111F
+Panel            #111F33
+Raised surface   #1A2C45
+Primary text     #F5F7FB
+Secondary text   #B8C5D9
+Host accent      #A7AEFF
+Border           #405069
+P1 / cyan        #60D5FF
+P2 / lime        #B3F36D
+P3 / orange      #FFAA62
+P4 / magenta     #E896FF
+Error / danger   #FF897A
+Success          #7CE3AF
+Player numbers, names and Target Rush reticle shapes supplement colour.
+Buttons have primary, secondary, danger, disabled and focus-visible variants.
+
+TYPE / FREE TO USE
+Space Grotesk: Regular, Medium, Bold — SIL Open Font License 1.1.
+IBM Plex Mono: Medium, Bold — SIL Open Font License 1.1.
+Font sources and the full notices are in LICENSE-ASSETS.md and the two
+*-OFL.txt files. No paid fonts or font binaries are included.
+Sizes / line heights (px):
+Small       20 / 28
+Label       24 / 32
+Body        32 / 44
+Subtitle    40 / 52
+Title       64 / 76
+Hero       112 / 124
+Room       160 / 180
+Countdown  280 / 300
+Score       56 / 68
+Text styles are native Figma styles, including fixed-width numerals for the
+room, countdown and scoring hierarchy.
+
+SPACING AND COMPONENTS
+Spacing scale (px): 8, 16, 24, 32, 48, 64, 96.
+Main screen inset: 64. Major section gap: 32; gameplay HUD gap: 24.
+Button height: 80, compact selector height: 64, player card: 508 x 240.
+The library also includes game tiles, score tiles, player chips, readiness
+pills and an editable QR vector. Most UI corners use the medium radius;
+pills use a rounded radius. Native variables bind the palette and spacing.
+
+HANDOFF NOTES
+The React layer owns the header, lobby, selectors, timer, scores and results;
+Phaser owns the gameplay area. These are screen designs, not implemented UI.
+Start stays disabled until connected players are motion-ready. Party is
+selected in the lobby example; Co-op is an alternate mode control requested
+by the issue, not a claim that the mode is implemented in the current app.
+Player names and scores are demonstration data.
+The example QR encodes https://example.com/join?room=KITE, deliberately not a
+live game session. Replace it with the server-provided room QR at runtime.
+If a host reconnect causes a running round to abort, return to the lobby as
+specified by ARCHITECTURE.md; do not promise mid-round state persistence.
+A disconnected player's final score remains visible, following the project's
+room/reconnect model.
+
+The only repository changes for this design entry belong in this folder.
